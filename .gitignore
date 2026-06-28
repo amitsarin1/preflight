@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime / local state (not source — must not ship)
+preflight_report.md
+*.local.json
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Word copies of promo docs (not source)
+word_versions/
